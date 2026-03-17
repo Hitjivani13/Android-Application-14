@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Student File Record App</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="student_name">Student Name</string>
+    <string name="roll_number">Roll Number</string>
+    <string name="course">Course</string>
+    <string name="phone">Phone Number</string>
+    <string name="address">Address</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="update">Update</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="add_student">Add Student</string>
+    <string name="student_details">Student Details</string>
+    <string name="edit_student">Edit Student</string>
+    <string name="search_students">Search students…</string>
+    <string name="no_students">No students found</string>
+    <string name="no_students_hint">Tap the + button to add your first student</string>
+    <string name="student_deleted">Student deleted</string>
+    <string name="undo">Undo</string>
+    <string name="loading">Loading…</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="field_required">This field is required</string>
+    <string name="invalid_email">Enter a valid email address</string>
+    <string name="password_too_short">Password must be at least 6 characters</string>
+    <string name="passwords_dont_match">Passwords do not match</string>
+    <string name="all_records">All Records</string>
+    <string name="upload_document">Upload Document</string>
+</resources>

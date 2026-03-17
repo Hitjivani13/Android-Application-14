@@ -1,0 +1,37 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# MacOS
+.DS_Store
+
+# Log Files
+*.log
+
+# C++ builds
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Keystore files
+*.jks
+*.keystore
+
+# We are keeping google-services.json here intentionally so anyone can run the app easily as requested.

@@ -1,0 +1,108 @@
+> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResValues
+> Task :app:generateDebugResources
+> Task :app:processDebugGoogleServices
+> Task :app:dataBindingMergeDependencyArtifactsDebug
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugResources
+> Task :app:javaPreCompileDebug
+> Task :app:dataBindingGenBaseClassesDebug
+> Task :app:mapDebugSourceSetPaths
+> Task :app:checkDebugAarMetadata
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeDebugJniLibFolders
+> Task :app:checkDebugDuplicateClasses
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+> Task :app:processDebugManifestForPackage
+> Task :app:mergeExtDexDebug
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:mergeLibDexDebug
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:processDebugResources
+
+> Task :app:compileDebugJavaWithJavac
+C:\Users\HIT JIVANI\OneDrive\Desktop\Androidstudioproject\app\src\main\java\com\example\project\data\StudentEntity.java:7: warning: There are multiple good constructors and Room will pick the no-arg constructor. You can use the @Ignore annotation to eliminate unwanted constructors.
+public class StudentEntity {
+       ^
+C:\Users\HIT JIVANI\OneDrive\Desktop\Androidstudioproject\app\src\main\java\com\example\project\data\StudentEntity.java:7: warning: There are multiple good constructors and Room will pick the no-arg constructor. You can use the @Ignore annotation to eliminate unwanted constructors.
+public class StudentEntity {
+       ^
+C:\Users\HIT JIVANI\OneDrive\Desktop\Androidstudioproject\app\src\main\java\com\example\project\StudentAdapter.java:60: error: cannot find symbol
+            tvName = v.findViewById(R.id.tvName); 
+                                        ^
+  symbol:   variable tvName
+  location: class id
+C:\Users\HIT JIVANI\OneDrive\Desktop\Androidstudioproject\app\src\main\java\com\example\project\StudentAdapter.java:61: error: cannot find symbol
+            tvRoll = v.findViewById(R.id.tvRoll); 
+                                        ^
+  symbol:   variable tvRoll
+  location: class id
+C:\Users\HIT JIVANI\OneDrive\Desktop\Androidstudioproject\app\src\main\java\com\example\project\StudentAdapter.java:62: error: cannot find symbol
+            btnDelete = v.findViewById(R.id.btnDelete);
+                                           ^
+  symbol:   variable btnDelete
+  location: class id
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+3 errors
+2 warnings
+
+> Task :app:compileDebugJavaWithJavac FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/HIT%20JIVANI/OneDrive/Desktop/Androidstudioproject/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  C:\Users\HIT JIVANI\OneDrive\Desktop\Androidstudioproject\app\src\main\java\com\example\project\data\StudentEntity.java:7: warning: There are multiple good constructors and Room will pick the no-arg constructor. You can use the @Ignore annotation to eliminate unwanted constructors.
+  public class StudentEntity {
+         ^
+  C:\Users\HIT JIVANI\OneDrive\Desktop\Androidstudioproject\app\src\main\java\com\example\project\StudentAdapter.java:60: error: cannot find symbol
+              tvName = v.findViewById(R.id.tvName); 
+                                          ^
+    symbol:   variable tvName
+    location: class id
+  C:\Users\HIT JIVANI\OneDrive\Desktop\Androidstudioproject\app\src\main\java\com\example\project\StudentAdapter.java:61: error: cannot find symbol
+              tvRoll = v.findViewById(R.id.tvRoll); 
+                                          ^
+    symbol:   variable tvRoll
+    location: class id
+  C:\Users\HIT JIVANI\OneDrive\Desktop\Androidstudioproject\app\src\main\java\com\example\project\StudentAdapter.java:62: error: cannot find symbol
+              btnDelete = v.findViewById(R.id.btnDelete);
+                                             ^
+    symbol:   variable btnDelete
+    location: class id
+  Note: Some input files use or override a deprecated API.
+  Note: Recompile with -Xlint:deprecation for details.
+  3 errors
+  2 warnings
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 3m 30s
+29 actionable tasks: 29 executed
